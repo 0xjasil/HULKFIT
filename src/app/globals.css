@@ -251,10 +251,9 @@ select {
 
 .header-inner {
   width: 100%;
-  max-width: 1184px; /* 1104 content + 80 padding: matches .page-container */
   height: 100%;
   margin: 0 auto;
-  padding: 0 40px;
+  padding: 0 clamp(40px, 6vw, 96px);
   display: grid;
   grid-template-columns: auto 1fr auto;
   align-items: center;
@@ -280,9 +279,8 @@ select {
 .primary-nav {
   display: flex;
   align-items: center;
-  justify-content: flex-start;
-  padding-left: clamp(16px, 4.5vw, 64px);
-  gap: 22px;
+  justify-content: center;
+  gap: 30px;
   font-family: "Antenna", Arial, sans-serif;
   font-size: 13px;
   font-weight: 700;
