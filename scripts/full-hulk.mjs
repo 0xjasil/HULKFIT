@@ -1,0 +1,10 @@
+import { chromium } from "playwright";
+const browser = await chromium.launch();
+const ctx = await browser.newContext({viewport:{width:1440,height:900}});
+const page = await ctx.newPage();
+await page.goto("http://127.0.0.1:3100/", {waitUntil:"networkidle"});
+await page.waitForTimeout(1500);
+await page.screenshot({path:"E:/tmp/barrys/local/hulk-full.png", fullPage:true});
+const h = await page.evaluate(()=>document.documentElement.scrollHeight);
+console.log(h);
+await browser.close();

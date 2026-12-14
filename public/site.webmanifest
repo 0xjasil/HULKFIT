@@ -1,0 +1,22 @@
+{
+  "name": "Hulk Fit",
+  "short_name": "Hulk Fit",
+  "description": "High-energy fitness studio in Kottakkal, Kerala.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#f7f7f7",
+  "theme_color": "#65C900",
+  "icons": [
+    {
+      "src": "/android-chrome-192x192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "/android-chrome-512x512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
